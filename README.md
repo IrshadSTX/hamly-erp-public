@@ -8,10 +8,11 @@ keys, customer data or source code.
 | File | Purpose |
 |---|---|
 | `app-version.json` | Tells installed apps about new versions |
+| `privacy-policy.html` | Privacy policy, opened from the app and the store listings |
 | `index.html`, `style.css` | Home page and shared page style |
 
-Do not rename this repository, its owner or `app-version.json`: installed apps
-read that exact address.
+Do not rename this repository, its owner, `app-version.json` or
+`privacy-policy.html`: installed apps use those exact addresses.
 
 ## Showing an update alert
 
